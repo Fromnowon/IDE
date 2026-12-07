@@ -1,14 +1,7 @@
 # IDE
 
-### 由于域名、服务器到期，演示站已经关闭
+在线IDE，支持C++和Python在线运行并返回结果，编辑器为 [Monaco Editor](https://github.com/microsoft/monaco-editor)，后端采用 [Judge0](https://github.com/judge0/judge0)。
 
-____
-
-在线IDE，上课自用，支持C++和Python在线运行并返回结果，编辑器为 [Monaco Editor](https://github.com/microsoft/monaco-editor)，后端采用 [Judge0](https://github.com/judge0/judge0)。
-
-~~编辑器初始化时会从远程请求相关数据：[https://lib.zzh.today/ide.json](https://lib.zzh.today/ide.json)~~
-
-~~demo: https://ide.zzh.today/~~
 
 **更新记录：**
 <details>
